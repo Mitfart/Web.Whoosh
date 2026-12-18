@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1f1f1">
+  <meta name="description" content="Whoosh — лёгкий, мощный и минималистичный фен.">
+  <title>Whoosh — новый дизайн, прежнее качество</title>
+  <link rel="preload" href="fonts/Inter-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="landing">
+    <header class="header">
+      <a class="brand" href="./">Mitfart</a>
+      <nav class="desktop-navigation" aria-label="Основная навигация"><a href="./">Главная</a><button data-about>О Компании</button><button data-order>Каталог</button><button data-order>Корзина</button></nav>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><i></i><i></i><i></i></button>
+      <nav class="mobile-menu" id="mobile-menu" hidden aria-label="Мобильная навигация"><a href="./">Главная</a><button data-about>О Компании</button><button data-order>Каталог</button><button data-order>Корзина</button></nav>
+    </header>
+    <div class="presentation">
+      <img class="product" src="assets/figma-source-1.png" alt="Чёрный фен Whoosh с красной турбиной">
+    </div>
+    <div class="copy">
+      <p class="eyebrow">Модель</p>
+      <h1>Whoosh</h1>
+      <p class="description"><span>Лёгкий, мощный и минималистичный - Whoosh создан для тех, кто ценит форму и функциональность.</span><span class="desktop-description"> Благодаря инновационной турбинной технологии и продуманной эргономике, он быстро сушит волосы, придавая им естественный объём и блеск.</span></p>
+    </div>
+    <button class="hotspot front" data-square aria-label="Турбинная технология" data-hint="Турбинная технология"><span></span></button>
+    <button class="hotspot body" data-square aria-label="Лёгкий корпус" data-hint="Лёгкий корпус"><span></span></button>
+    <button class="hotspot handle" data-square aria-label="Продуманная эргономика" data-hint="Продуманная эргономика"><span></span></button>
+    <output class="hint" hidden></output>
+    <button class="order" data-order>Оформить заказ</button>
+  </main>
+  <dialog id="order" aria-labelledby="order-title"><button class="close" data-close aria-label="Закрыть">×</button><h2 id="order-title">Whoosh</h2><img class="dialog-product" src="assets/figma-source-1.png" alt="Фен Whoosh"><p>Чёрный корпус / красная турбина.</p><p>Портфолио-концепт. Оформление заказа и оплата не подключены.</p></dialog>
+  <dialog id="about" aria-labelledby="about-title"><button class="close" data-close aria-label="Закрыть">×</button><h2 id="about-title">Whoosh by Mitfart</h2><p>Лёгкий, мощный и минималистичный. Независимый дизайн-концепт продукта.</p><a href="https://github.com/Mitfart/Web.Whoosh">Исходный проект ↗</a></dialog>
+</body>
+</html>

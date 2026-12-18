@@ -1,16 +1,22 @@
 # Whoosh
 
+[![Open website — GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Demo-a9162f?style=for-the-badge&logo=github&logoColor=white)](https://mitfart.github.io/Web.Whoosh/)
+
 ![Design presentation](images/presentation.jpg)
 
 ![Website screen](images/screen-1.png)
 
 ![Website screen](images/screen-2.jpg)
 
-A first-screen website design for a hair dryer.
+A responsive Whoosh hair dryer website implemented from the Figma design.
 
 ## About
 
-Designed by [Mitfart](https://github.com/Mitfart) as an independent, abstract web design exercise. This is a concept, not client work or a finished live website. The design may be implemented in HTML in the future.
+Built from the original design by [Mitfart](https://github.com/Mitfart). A responsive, single-screen landing page with interactive product hints and a mobile menu; checkout is a demo.
+
+## Run and deploy
+
+Open `index.html` locally. The workflow in `.github/workflows/pages.yml` deploys to GitHub Pages on pushes to `main` (set the Pages source to **GitHub Actions** in repository settings first).
 
 [Open the design in Figma](https://www.figma.com/design/5OFylngQPKttm3fsEUwACd/YudaevSchool_2?node-id=0-1&t=LhQVzO7NeIFWCeWb-1)
 
